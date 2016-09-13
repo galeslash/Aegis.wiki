@@ -1,5 +1,5 @@
 <h1 align="center">Project Case Description</h1>
-<h2 align="center">Blood Donor app - tentative</h2>
+<h2 align="center">The Red Journal</h2>
 <h3>Group Aegis</h3>
 
 Members:
