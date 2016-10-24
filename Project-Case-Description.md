@@ -1,6 +1,5 @@
-<h1 align="center">Project Case Description</h1>
-<h2 align="center">The Red Journal</h2>
-<h3>Group Aegis</h3>
+<h1 align="center">The Red Journal</h1>
+<h2 align="center">Group Aegis</h2>
 
 Members:
 <p>Amelia Rahastiyani</p>
