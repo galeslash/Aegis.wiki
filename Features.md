@@ -1,3 +1,5 @@
+<h1 align="center"> The Red Journal </h1>
+
 <h3> Login </h3>
 This is where first time users or logged out users will be sent to after the initial startup. Here, user's can log in by inputting their email and password for the app. Once logged in, the app will not show this page again (going straight to the home page whenever the user accesses the app) unless the user logs out from their account.
 
