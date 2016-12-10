@@ -34,4 +34,4 @@ When users wants to make a donation, access this page from Home to find out the 
 Users can request a blood donation by tapping on a location on the map (by accessing the Donor page in Home) and then tapping on the popup to fill the details in the request donation form.
 
 <h3> Trivia </h3>
-Users can read trivias provided in Home for their amusement, the app wil generate new trivias everytime the user accesses Home.
+Users can read trivias provided in Home for their amusement, the app will generate new trivias every time the user accesses Home.
