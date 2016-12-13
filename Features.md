@@ -16,10 +16,10 @@ After the user has logged in, the app will take the user straight to this page. 
 This page can be accessed from the home page, through a button located on the right-hand side of the page. The page will show official requirements that the user must fulfill to become a blood donor and another list of requirements that makes a user unsuitable for blood donating.
 
 <h3> Contact Us </h3>
-If a user has any sort of complaint or a report of a found bug in the app, they can contact the admins through this page. This page can be accessed through the action bar at the top-right side of the home page.
+If a user has any sort of complaint or a report of a found bug in the app, they can contact the admins through this page. This page can be accessed in the drawer menu.
 
 <h3> Logout </h3>
-Users can log out from their account by tapping on the logout button located in the action bar at the top-right side of the home page.
+Users can log out from their account by tapping on the logout button located in the drawer menu.
 
 <h3> Donation History </h3>
 Users can review their donation history by tapping on the button in the drawer. The page will show their history in the forms of cards that can be interacted to show the full details in the card.
@@ -28,10 +28,13 @@ Users can review their donation history by tapping on the button in the drawer. 
 This page shows the user's profile details, including the ability to edit the information of their profiles. It can be accessed through the drawer.
 
 <h3> Donor </h3>
-When users wants to make a donation, access this page from Home to find out the nearest blood donating insitution based on their current location. It will show the locations on the map and users can get the directions to the location via Google Maps.
+When users want to make a donation, access this page from Home to find out the nearest blood donating insitution based on their current location. It will show the locations on the map and users can get the directions to the location via Google Maps.
 
 <h3> Request Donation </h3>
 Users can request a blood donation by tapping on a location on the map (by accessing the Donor page in Home) and then tapping on the popup to fill the details in the request donation form.
 
 <h3> Trivia </h3>
 Users can read trivias provided in Home for their amusement, the app will generate new trivias every time the user accesses Home.
+
+<h3> Drawer Menu </h3>
+Users can easily navigate around our app by swiping left to open the drawer. In it are the User Profile, Contact Us, and Donation History pages. Users can log out out of their account by using the drawer.
